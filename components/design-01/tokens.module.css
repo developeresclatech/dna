@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "D1 Nomina Trial";
+  src: url("/fonts/design-01/NominaTrial-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Design 01 — isolated design tokens extracted from Figma frame 96:1438 (1920 x 9273). */
+.root {
+  --d1-bg: #ede7d4;
+  --d1-ink: #372a25;
+  --d1-ink-muted: rgba(55, 42, 37, 0.62);
+  --d1-kicker: #716c64;
+  --d1-caption: #6e6a63;
+  --d1-red: #cd3035;
+  --d1-red-cta: rgba(205, 48, 53, 0.92);
+  --d1-red-hover: #372a25;
+  --d1-blue: #446982;
+  --d1-footer: #1b1714;
+  --d1-footer-rule: #544f49;
+  --d1-footer-link: #c9c3ba;
+  --d1-footer-meta: #bcb6ad;
+  --d1-footer-dot: #d74e3c;
+  --d1-hero-title: #def2ff;
+  --d1-card-surface: #d9d1bd;
+  --d1-journal-surface: #e4e0d8;
+  --d1-look-surface: #d8d2c2;
+
+  /* Centralized font tokens with authentic Nomina Trial Medium loaded. */
+  --d1-font-display: var(--font-archivo-black), "Archivo Black", "Arial Black", sans-serif;
+  --d1-font-ui: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --d1-font-black: "Arial Black", var(--font-archivo-black), Arial, sans-serif;
+  --d1-font-editorial: "D1 Nomina Trial", var(--font-archivo), Arial, sans-serif;
+
+  background: var(--d1-bg);
+  color: var(--d1-ink);
+  font-family: var(--d1-font-ui);
+  overflow-x: clip;
+}

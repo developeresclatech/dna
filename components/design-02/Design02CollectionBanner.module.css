@@ -1,0 +1,149 @@
+.banner {
+  position: relative;
+  height: clamp(420px, 46.927vw, 901px);
+  overflow: hidden;
+  background: #141211;
+  color: #ffffff;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.banner[data-variant="tees"],
+.banner[data-variant="hoodies"] {
+  margin-top: clamp(56px, 13.02vw, 250px);
+}
+
+.banner[data-variant="graphic"] {
+  height: clamp(420px, 46.875vw, 900px);
+  margin-top: clamp(56px, 13.85vw, 266px);
+}
+
+.mediaClip {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.mediaWrap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (min-width: 769px) {
+  .banner:hover .mediaWrap {
+    transform: scale(1.02);
+  }
+}
+
+.image {
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.banner[data-variant="tees"] .image {
+  object-position: center 15%;
+}
+
+.banner[data-variant="hoodies"] .image {
+  object-position: center;
+}
+
+.banner[data-variant="graphic"] .image {
+  object-position: center 20%;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 58.6%, #000000 97.1%);
+  pointer-events: none;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.banner[data-variant="hoodies"] .scrim,
+.banner[data-variant="graphic"] .scrim {
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.3) 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 58.6%, #000000 97.1%);
+}
+
+.banner:hover .scrim {
+  opacity: 0.96;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 0 20px clamp(40px, 4.6875vw, 90px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 clamp(18px, 1.5625vw, 30px);
+  font-family: var(--d2-font-display);
+  font-size: clamp(30px, 3.55vw, 68.166px);
+  font-weight: 400;
+  line-height: 0.91;
+  text-transform: uppercase;
+}
+
+.cta {
+  min-width: 214px;
+  min-height: 51px;
+  padding: 14px 20px 13px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--d2-red);
+  color: #ffffff;
+  font-family: var(--d2-font-ui);
+  font-size: clamp(14px, 1.0417vw, 20px);
+  font-weight: 500;
+  line-height: 23.026px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cta:hover {
+  background: var(--d2-red-hover);
+}
+
+@media (max-width: 640px) {
+  .banner,
+  .banner[data-variant="graphic"] {
+    height: 360px;
+    min-height: 360px;
+    margin-top: 52px;
+  }
+
+  .banner[data-variant="tees"],
+  .banner[data-variant="hoodies"] {
+    margin-top: 52px;
+  }
+
+  .content {
+    padding: 0 16px 28px;
+  }
+
+  .title {
+    font-size: clamp(28px, 8.2vw, 38px);
+    margin-bottom: 18px;
+  }
+
+  .cta {
+    min-width: 190px;
+    min-height: 44px;
+    padding: 11px 18px;
+    font-size: 14px;
+  }
+}

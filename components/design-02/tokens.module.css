@@ -1,0 +1,59 @@
+@font-face {
+  font-family: "D2 Nomina Trial";
+  src: url("/fonts/design-02/NominaTrial-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "D2 Avenir LT Pro";
+  src: url("/fonts/design-02/AvenirLTStd-Roman.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "D2 B612";
+  src: url("/fonts/design-02/B612-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Design 02 — isolated tokens extracted from Figma frame 2:382 (1920 x 10834). */
+.root {
+  --d2-bg: #ede7d4;
+  --d2-card-bg: #fff8e3;
+  --d2-card-border: #e8e8e8;
+  --d2-ink: #000000;
+  --d2-ink-brown: #372a25;
+  --d2-kicker: #716c64;
+  --d2-caption: #6e6a63;
+  --d2-red: #cd3035;
+  --d2-red-cta: rgba(205, 48, 53, 0.92);
+  --d2-red-hover: #372a25;
+  --d2-blue: #446982;
+  --d2-footer: #1b1714;
+  --d2-footer-rule: #544f49;
+  --d2-footer-link: #c9c3ba;
+  --d2-footer-meta: #bcb6ad;
+  --d2-footer-dot: #d74e3c;
+  --d2-hero-title: #def2ff;
+  --d2-journal-surface: #e4e0d8;
+
+  /* Centralized font variables matching Figma 2:382 typography hierarchy. */
+  --d2-font-display: var(--font-archivo-black), "Archivo Black", var(--font-archivo), Arial, sans-serif;
+  --d2-font-heading-bold: var(--font-archivo), "Archivo", Arial, sans-serif;
+  --d2-font-body: "D2 B612", Arial, sans-serif;
+  --d2-font-ui: "D2 Nomina Trial", var(--font-archivo), Arial, sans-serif;
+  --d2-font-price: "D2 Avenir LT Pro", "Avenir Next", Arial, sans-serif;
+  --d2-font-editorial-ui: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --d2-font-editorial-black: "Arial Black", var(--font-archivo-black), Arial, sans-serif;
+
+  background: var(--d2-bg);
+  color: var(--d2-ink);
+  font-family: var(--d2-font-editorial-ui);
+  overflow-x: clip;
+}

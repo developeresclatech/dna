@@ -1,0 +1,317 @@
+.section {
+  padding-top: clamp(56px, 13.02vw, 250px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 947fr) minmax(0, 973fr);
+  align-items: stretch;
+}
+
+.leftCol {
+  position: relative;
+  height: clamp(520px, 49.479vw, 950px);
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  overflow: hidden;
+  background: #141211;
+}
+
+.leftFrame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.leftSlideMotion {
+  position: absolute;
+  inset: 0;
+  will-change: transform, opacity;
+}
+
+.leftImage {
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.leftCol:hover .leftImage {
+  transform: scale(1.02);
+}
+
+.leftGradient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 68%, rgba(0, 0, 0, 0.42) 100%);
+}
+
+.dotsBar {
+  position: absolute;
+  right: clamp(16px, 1.45vw, 28px);
+  bottom: clamp(16px, 1.7vw, 33px);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.dotBtn {
+  position: relative;
+  min-width: 34px;
+  height: 44px;
+  padding: 0 5px;
+  border: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.dotBtn[data-active="true"] {
+  min-width: 56px;
+}
+
+.dotVisual {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: clamp(14px, 1.2vw, 23.5px);
+  height: clamp(14px, 1.2vw, 23.5px);
+  border-radius: 999px;
+  background: #d9d9d9;
+  transition:
+    width 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.22s ease;
+}
+
+.dotBtn[data-active="true"] .dotVisual {
+  width: clamp(32px, 2.46vw, 47.2px);
+  height: clamp(12px, 0.91vw, 17.5px);
+  background: rgba(212, 74, 78, 0.45);
+}
+
+.dotProgress {
+  position: absolute;
+  inset: 0;
+  transform-origin: left center;
+  border-radius: inherit;
+  background: #d44a4e;
+}
+
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 clamp(24px, 4.5vw, 90px);
+  text-align: center;
+}
+
+.heading {
+  margin: 0 0 clamp(22px, 2.19vw, 42px);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--d2-font-heading-bold);
+  font-size: clamp(34px, 3.484vw, 66.891px);
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--d2-ink-brown);
+  text-transform: uppercase;
+}
+
+.cardStage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.verticalWrap {
+  position: absolute;
+  left: -38px;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-90deg);
+  transform-origin: center;
+  pointer-events: none;
+}
+
+.verticalLabel {
+  display: inline-block;
+  font-family: var(--d2-font-body);
+  font-size: clamp(12px, 1.032vw, 19.822px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: clamp(1.8px, 0.172vw, 3.3036px);
+  color: var(--d2-red);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pieceCard {
+  position: relative;
+  width: clamp(230px, 19.73vw, 378.84px);
+  aspect-ratio: 378.838 / 568.187;
+  padding: 0;
+  border: 0;
+  border-radius: 16.518px;
+  overflow: hidden;
+  background: #141211;
+  cursor: pointer;
+  box-shadow: 0 18px 42px rgba(55, 42, 37, 0.12);
+}
+
+.pieceMotion {
+  position: absolute;
+  inset: 0;
+  will-change: transform, opacity, filter;
+}
+
+.pieceMotion[data-fit="contain"] {
+  background: var(--d2-card-bg);
+}
+
+.pieceImg {
+  object-fit: cover;
+  object-position: center 18%;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pieceImgContain {
+  object-fit: contain;
+  object-position: center;
+  padding: 24px;
+  mix-blend-mode: multiply;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pieceCard:hover .pieceImg,
+.pieceCard:hover .pieceImgContain {
+  transform: scale(1.03);
+}
+
+.copyWrap {
+  min-height: clamp(72px, 5.2vw, 96px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: clamp(18px, 1.5vw, 28px) 0 clamp(20px, 2vw, 36px);
+}
+
+.copy {
+  margin: 0;
+  max-width: 332px;
+  font-family: var(--d2-font-body);
+  font-size: clamp(15px, 1.147vw, 22.024px);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--d2-ink);
+}
+
+.inlinePrice {
+  color: var(--d2-red);
+  font-family: var(--d2-font-price);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cta {
+  min-width: min(259.88px, 100%);
+  min-height: 56.16px;
+  padding: 15px 24px 14px;
+  border: 0;
+  border-radius: 4.405px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--d2-red);
+  color: #ffffff;
+  font-family: var(--d2-font-ui);
+  font-size: clamp(15px, 1.147vw, 22.024px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 1.1012px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cta:hover {
+  background: var(--d2-red-hover);
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .leftCol {
+    height: clamp(360px, 86vw, 560px);
+    border-radius: 0;
+  }
+
+  .rightCol {
+    padding: 0 20px;
+  }
+
+  .verticalWrap {
+    left: -26px;
+  }
+
+  .verticalLabel {
+    font-size: 13px;
+    letter-spacing: 2.1px;
+  }
+
+  .pieceCard {
+    width: clamp(230px, 60vw, 320px);
+  }
+}
+
+@media (max-width: 520px) {
+  .section {
+    padding-top: 56px;
+  }
+
+  .dotsBar {
+    right: 8px;
+    bottom: 8px;
+  }
+
+  .dotBtn {
+    min-width: 28px;
+    padding: 0 3px;
+  }
+
+  .dotBtn[data-active="true"] {
+    min-width: 44px;
+  }
+
+  .cardStage {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .verticalWrap {
+    position: static;
+    transform: none;
+  }
+
+  .verticalLabel {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .pieceCard {
+    width: min(300px, 82vw);
+  }
+
+  .cta {
+    width: min(260px, 100%);
+    min-height: 48px;
+    font-size: 15px;
+  }
+}

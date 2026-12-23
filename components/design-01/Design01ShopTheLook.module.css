@@ -1,0 +1,150 @@
+.section {
+  margin-top: clamp(64px, 13.02vw, 250px);
+  background: var(--d1-bg);
+  display: grid;
+  grid-template-columns: 56fr 44fr;
+  min-height: clamp(560px, 53.02vw, 1018.06px);
+}
+
+.photoCol {
+  position: relative;
+  min-height: 540px;
+  overflow: hidden;
+  background: var(--d1-look-surface);
+}
+
+.mainImage {
+  object-fit: cover;
+  object-position: center;
+}
+
+.copyCol {
+  display: flex;
+  align-items: center;
+  padding: clamp(40px, 4.9vw, 94.5px) clamp(24px, 3.514vw, 67.47px);
+}
+
+.copyInner {
+  width: 100%;
+  max-width: 577.5px;
+}
+
+.kicker {
+  margin: 0 0 clamp(14px, 1.4vw, 27px);
+  font-family: var(--d1-font-ui);
+  font-size: 12.294px;
+  line-height: 17.83px;
+  letter-spacing: 1.72px;
+  color: var(--d1-kicker);
+  text-transform: uppercase;
+}
+
+.heading {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--d1-font-display);
+  font-size: clamp(38px, 3.8654vw, 74.216px);
+  font-weight: 400;
+  line-height: 0.88;
+  color: var(--d1-ink);
+  text-transform: uppercase;
+}
+
+.headingAccent {
+  color: var(--d1-red);
+}
+
+.description {
+  margin: clamp(14px, 0.84vw, 16.2px) 0 clamp(20px, 1.4vw, 27px);
+  max-width: 412px;
+  font-family: var(--d1-font-ui);
+  font-size: 13.494px;
+  line-height: 19.57px;
+  color: var(--d1-ink);
+}
+
+.miniGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(10px, 0.7vw, 13.5px);
+}
+
+.miniCard {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+
+.miniMedia {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: var(--d1-look-surface);
+}
+
+.miniImage {
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+}
+
+.miniCard:hover .miniImage {
+  transform: scale(1.02);
+  opacity: 0.94;
+}
+
+.miniCaption {
+  margin: 9.45px 0 0;
+  font-family: var(--d1-font-black);
+  font-size: clamp(9.5px, 0.51vw, 10.5px);
+  line-height: 14.09px;
+  letter-spacing: 0.486px;
+  color: var(--d1-ink);
+  text-transform: uppercase;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.miniCard:hover .miniCaption {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 960px) {
+  .section {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .photoCol {
+    aspect-ratio: 4 / 5;
+    min-height: 0;
+  }
+
+  .copyCol {
+    padding: 36px 20px 56px;
+  }
+
+  .copyInner {
+    max-width: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    margin-top: 56px;
+  }
+
+  .copyCol {
+    padding: 32px 16px 48px;
+  }
+
+  .miniCaption {
+    font-size: 10px;
+    line-height: 1.4;
+  }
+}
